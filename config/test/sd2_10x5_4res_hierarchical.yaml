@@ -1,0 +1,10 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../train/sd2_10x5_4res_hierarchical.yaml
+
+test_data: [10x5+mix]
+test_method: [FIFO, MOR, SPT, MWKR]
+generate_gantt: false
+

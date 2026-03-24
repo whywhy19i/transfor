@@ -1,0 +1,5 @@
+# Resource-aware variant: allow policy to participate in resource decisions.
+enable_resource_decision: true
+resource_policy: joint
+resource_reward_coef: 0.1
+resource_null_option: true

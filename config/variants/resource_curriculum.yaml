@@ -1,0 +1,3 @@
+# Gradually enable learned resource allocation after warm-up.
+resource_curriculum: true
+resource_curriculum_warmup: 200

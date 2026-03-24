@@ -1,0 +1,10 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../variants/hierarchical_multi_agent.yaml
+
+test_model: [10x5+mix]
+test_data: [10x5+mix]
+generate_gantt: true
+gantt_instances: 1
+gantt_show: false

@@ -1,0 +1,6 @@
+# Entropy衰减策略：在训练后期逐步降低探索权重。
+entropy_schedule:
+  enable: true
+  start_coef: 0.02
+  end_coef: 0.005
+  decay_updates: 600

@@ -1,0 +1,14 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/hierarchical_multi_agent.yaml
+
+# 层级策略默认参数，可按需再覆盖
+max_updates: 3000
+# larger batch of parallel envs by default
+num_envs: 20
+entloss_coef: 0.02
+validate_timestep: 8
+reset_env_timestep: 16
+log_tag: sd2_mix_hierarchical

@@ -1,0 +1,21 @@
+# 启用层级多智能体架构：作业-机器网络 + 资源网络协同。
+hierarchical_mode: true
+enable_resource_decision: true
+resource_policy: joint
+resource_curriculum: true
+# earlier intervention
+resource_curriculum_warmup: 150
+resource_agent_hidden_dim: 64
+resource_agent_num_layers: 2
+resource_agent_lr: 0.0003
+
+# stronger signals for resource agent
+resource_reward_coef: 0.15
+resource_adv_mix_coef: 0.4
+resource_action_penalty: 1.0
+
+# avoid leaking best-resource info into pair features when resource agent is active
+disable_res_min_arrival_in_pairs: true
+
+# provide more global signals to resource agent/central critic
+resource_extra_global_feats: 4

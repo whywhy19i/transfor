@@ -1,0 +1,12 @@
+# Network architecture defaults for DANIEL PPO agent.
+num_heads_OAB: [4, 4]
+num_heads_MAB: [4, 4]
+layer_fea_output_dim: [32, 8]
+num_mlp_layers_actor: 3
+hidden_dim_actor: 64
+num_mlp_layers_critic: 3
+hidden_dim_critic: 64
+dropout_prob: 0.0
+lr: 0.0003
+minibatch_size: 1024
+gae_lambda: 0.98

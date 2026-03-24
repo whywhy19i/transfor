@@ -1,0 +1,5 @@
+# Baseline configuration: environment handles dynamic resource assignment greedily.
+enable_resource_decision: false
+resource_policy: auto
+resource_reward_coef: 0.0
+resource_curriculum: false

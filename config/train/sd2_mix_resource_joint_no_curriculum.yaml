@@ -1,0 +1,14 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/joint_resource_rl.yaml
+
+# 不使用课程学习，直接开放资源动作。
+resource_curriculum: false
+resource_curriculum_warmup: 0
+max_updates: 1500
+entloss_coef: 0.02
+validate_timestep: 8
+reset_env_timestep: 16
+log_tag: sd2_mix_resource_joint_no_curriculum

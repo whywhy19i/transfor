@@ -1,0 +1,52 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+
+# 10x5 SD2 hierarchical training with heuristic JM counterfactual
+n_j: 10
+n_m: 5
+data_suffix: mix
+
+# Dynamic resource configuration
+num_dynamic_resources: 3
+enable_dynamic_resource: true
+resource_move_base: 5.0
+resource_move_linear: 2.0
+resource_init_positions: [1, 3, 5]
+
+# Hierarchical multi-agent toggles
+hierarchical_mode: true
+enable_resource_decision: true
+resource_policy: joint
+resource_curriculum: true
+resource_curriculum_warmup: 50
+resource_agent_hidden_dim: 64
+resource_agent_num_layers: 2
+resource_agent_lr: 0.0003
+resource_reward_coef: 0.0
+resource_adv_mix_coef: 0.4
+resource_action_penalty: 1.0
+disable_res_min_arrival_in_pairs: true
+resource_extra_global_feats: 4
+
+# JM heuristic counterfactual
+jm_cf_enable: true
+jm_cf_mix_coef: 0.2
+jm_cf_heuristic: wait_time
+
+# Training schedule
+max_updates: 500
+num_envs: 20
+validate_timestep: 10
+reset_env_timestep: 20
+
+# PPO core parameters
+lr: 0.0003
+gae_lambda: 1.0
+minibatch_size: 1024
+k_epochs: 4
+entloss_coef: 0.01
+
+# Logging
+log_tag: sd2_10x5_jm_cf

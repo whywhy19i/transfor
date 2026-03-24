@@ -1,0 +1,22 @@
+ni# 完整方法：Leader观察资源状态（启用前向资源注入）
+# 用于与当前消融状态（disable_res_min_arrival_in_pairs=true）对比
+
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/hierarchical_multi_agent.yaml
+
+# 覆盖hierarchical配置：启用资源信息注入到pair features
+disable_res_min_arrival_in_pairs: false
+
+# 使用最优超参数
+n_j: 10
+n_m: 5
+max_updates: 3000
+gae_lambda: 1.0
+resource_adv_mix_coef: 0.5
+
+# 日志标识
+log_tag: "ablation_resource_obs_enabled"
+model_suffix: "+resObs_enabled"

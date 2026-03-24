@@ -1,0 +1,10 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../train/sd2_40x10_5res_hierarchical.yaml
+
+test_model: [40x10+mix+5res]
+test_data: [40x10+mix]
+generate_gantt: false
+

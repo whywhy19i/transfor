@@ -1,0 +1,38 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/hierarchical_multi_agent.yaml
+
+# 20x10 环境配置
+n_j: 20
+n_m: 10
+data_suffix: mix
+
+# 5个动态资源配置
+num_dynamic_resources: 5
+enable_dynamic_resource: true
+resource_move_base: 1.0
+resource_move_linear: 0.5
+resource_init_positions: [0, 2, 5, 7, 9]
+
+# 训练参数（针对大规模问题优化）
+max_updates: 5000
+num_envs: 20  # 适中的并行数（避免显存溢出）
+validate_timestep: 25  # 减少验证频率
+reset_env_timestep: 50
+
+# PPO 优化
+minibatch_size: 2048  # 增加 batch size 以减少更新次数
+k_epochs: 3  # 减少 PPO epoch 数
+
+# 网络容量（使用默认配置）
+# embedding_dim_ops: 128
+# embedding_dim_mchs: 64
+# layer_fea_output_dim: [64, 16]
+
+# 熵系数调整（鼓励探索）
+entloss_coef: 0.03
+
+# 日志标签
+log_tag: sd2_20x10_5res_hierarchical

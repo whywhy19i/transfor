@@ -1,0 +1,51 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/hierarchical_multi_agent.yaml
+
+# 15x10 环境配置
+n_j: 15
+n_m: 10
+data_suffix: mix
+
+# 5个动态资源配置
+num_dynamic_resources: 5
+enable_dynamic_resource: true
+resource_move_base: 1.0
+resource_move_linear: 0.5
+resource_init_positions: [0, 2, 5, 7, 9]
+
+# 层级多智能体配置
+hierarchical_mode: true
+enable_resource_decision: true
+resource_policy: joint
+resource_curriculum: true
+resource_curriculum_warmup: 100
+resource_agent_hidden_dim: 64
+resource_agent_num_layers: 2
+resource_agent_lr: 0.0003
+resource_reward_coef: 0.15
+resource_adv_mix_coef: 0.4
+resource_action_penalty: 1.0
+disable_res_min_arrival_in_pairs: true
+resource_extra_global_feats: 4
+
+# 训练参数（优化配置）
+max_updates: 4000
+num_envs: 24
+validate_timestep: 25
+reset_env_timestep: 50
+
+# PPO 优化
+lr: 0.0003
+gae_lambda: 1.0
+minibatch_size: 2048
+k_epochs: 3
+
+# 熵系数
+entloss_coef: 0.025
+
+# 日志标签
+log_tag: sd2_15x10_5res_hierarchical
+model_suffix: +5res

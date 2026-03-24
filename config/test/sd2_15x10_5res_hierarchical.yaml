@@ -1,0 +1,28 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../variants/hierarchical_multi_agent.yaml
+
+# 15x10 环境配置(必须与训练一致)
+n_j: 15
+n_m: 10
+data_suffix: mix
+
+# 5个动态资源配置(必须与训练一致!)
+num_resources: 5
+enable_dynamic_resource: true
+resource_move_base: 1.0
+resource_move_linear: 0.5
+resource_init_positions: [0, 2, 5, 7, 9]
+
+# 测试参数
+test_data: [15x10+mix]
+test_model: [15x10+mix]
+test_mode: true
+sample_times: 10
+
+# 可选: 生成Gantt图
+generate_gantt: false
+gantt_instances: 3
+gantt_output_dir: ./gantt_results/15x10_5res_hierarchical
+gantt_show: false

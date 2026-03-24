@@ -1,0 +1,12 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/baseline_auto_resource.yaml
+
+# Baseline + Entropy 衰减实验
+entloss_coef: 0.02
+entropy_decay_enable: true
+entropy_decay_target: 0.005
+entropy_decay_steps: 600
+log_tag: sd2_mix_baseline_entropy

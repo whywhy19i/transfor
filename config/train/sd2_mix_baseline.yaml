@@ -1,0 +1,12 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/baseline_auto_resource.yaml
+
+# Training overrides specific to the SD2 10x5 baseline experiment.
+max_updates: 1200
+validate_timestep: 10
+reset_env_timestep: 20
+train_size: 10x5
+log_tag: sd2_mix_baseline

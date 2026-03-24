@@ -1,0 +1,6 @@
+# 消融实验2:仅启用时序感知OAB(操作注意力)
+# 测试"紧急度驱动的前驱/后继权重调整"的贡献
+
+# 消融设置:只启用OAB时序感知
+enable_dynamic_attention: false  # MAB保持静态
+enable_temporal_op_attn: true    # OAB动态化

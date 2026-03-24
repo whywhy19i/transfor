@@ -1,0 +1,33 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/hierarchical_multi_agent.yaml
+
+# 20x5规模专用配置（使用最优超参数 GAE=1.0, cf=0.5）
+n_j: 20
+n_m: 5
+n_op: 100  # 20 jobs * 5 ops per job (avg)
+
+# 训练规模标识
+train_size: 20x5
+
+# 训练时间（与10x5保持一致）
+max_updates: 3000
+
+# 更多并行环境加速训练
+num_envs: 32
+
+# 降低验证频率（规模大时每次验证更慢）
+validate_timestep: 20
+reset_env_timestep: 40
+
+# 最优超参数（从10x5实验得出）
+gae_lambda: 1.0
+resource_adv_mix_coef: 0.5
+
+# 日志标签
+log_tag: sd2_20x5_hierarchical
+
+# 模型后缀（自动命名）
+model_suffix: +gae1_cf05

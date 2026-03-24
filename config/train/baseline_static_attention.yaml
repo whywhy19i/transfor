@@ -1,0 +1,6 @@
+# Baseline:传统静态注意力(对照组)
+# 与原始DAN完全一致,用于对比动态注意力的提升
+
+# Baseline设置:禁用所有动态机制(默认值)
+enable_dynamic_attention: false  # MAB静态
+enable_temporal_op_attn: false   # OAB静态

@@ -1,0 +1,6 @@
+# 消融实验1:仅启用动态MAB(机器注意力)
+# 测试"局部竞争↔全局协调"门控机制的贡献
+
+# 消融设置:只启用MAB动态化
+enable_dynamic_attention: true  # MAB动态化
+enable_temporal_op_attn: false  # OAB保持静态

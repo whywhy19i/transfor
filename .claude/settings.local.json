@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(screen -r:*)",
+      "Bash(python3:*)",
+      "WebSearch",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "Bash(git checkout:*)",
+      "Bash(git restore:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git cherry-pick:*)",
+      "Bash(git branch:*)",
+      "Read(//home/robot/.claude/**)",
+      "Bash(python:*)",
+      "Bash(chmod:*)",
+      "Bash(cat:*)",
+      "Bash(sed:*)",
+      "WebFetch(domain:www.sciencedirect.com)",
+      "WebFetch(domain:link.springer.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "Bash(pdflatex:*)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "enabledMcpjsonServers": [
+    "mcp-server-time",
+    "desktop-commander"
+  ]
+}

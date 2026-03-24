@@ -1,0 +1,4 @@
+# 关闭工件转移与动态资源，用于消融实验。
+enable_job_movement: false
+enable_dynamic_resource: false
+num_dynamic_resources: 0

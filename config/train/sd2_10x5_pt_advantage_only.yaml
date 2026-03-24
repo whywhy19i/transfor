@@ -1,0 +1,34 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/hierarchical_multi_agent.yaml
+
+# PT Advantage Only - Simplified Feature Design (13→18 dims)
+# Based on: sd2_mix_hierarchical.yaml
+# Purpose: 验证精简特征设计 - 仅保留PT Advantage特征
+# Key insight: 5个新特征中只有PT Advantage真正有价值
+# Features 5,6,8,9 设置为0（删除slack/critical/load/competition）
+# Feature 7 保留（PT advantage: 相对最优机器的处理时间优势）
+
+# 训练轮数
+max_updates: 1500
+
+# 并行环境数
+num_envs: 32
+
+# 验证频率
+validate_timestep: 30
+reset_env_timestep: 100
+
+# Entropy系数
+entloss_coef: 0.02
+
+# 标识
+log_tag: sd2_10x5_pt_advantage_only
+model_suffix: "_pt_advantage_only"
+cover_train_flag: true
+
+# 测试配置
+test_data: [10x5+mix]
+test_model: [10x5+mix_pt_advantage_only]

@@ -1,0 +1,7 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../variants/no_job_movement.yaml
+
+test_model: [10x5+mix]
+test_data: [10x5+mix]

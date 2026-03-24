@@ -1,0 +1,9 @@
+# Environment-specific adjustments for SD2 dataset family.
+data_source: SD2
+model_source: SD2
+train_size: 10x5
+n_j: 10
+n_m: 5
+n_op: 50
+data_suffix: mix
+model_suffix: ""

@@ -1,0 +1,13 @@
+include:
+  - ../base/defaults.yaml
+  - ../base/env_sd2.yaml
+  - ../base/model_daniel.yaml
+  - ../variants/joint_resource_rl.yaml
+  - ../variants/resource_curriculum.yaml
+
+# Training schedule tuned for resource-aware agent.
+max_updates: 1500
+entloss_coef: 0.02
+validate_timestep: 8
+reset_env_timestep: 16
+log_tag: sd2_mix_resource_joint
